@@ -137,15 +137,19 @@
         </button>
       </div>
     </aside>
-    <main class="h-full">
-      <section id="charts-container">
-        <div class="h-[36dvh]">
+    <main class="h-full col-span-2 row-span-2">
+      <section id="charts-container" class="flex flex-col h-full py-2 px-4 gap-2">
+        <div class="flex flex-col w-full flex-2 min-h-0 text-center font-bold">
           <p>Resultado Final</p>
-          <canvas id="final-money-distribution"></canvas>
+          <div class="relative w-full flex-1 min-h-0">
+            <canvas id="final-money-distribution"></canvas>
+          </div>
         </div>
-        <div class="h-[56dvh]">
+        <div class="flex flex-col w-full flex-3 min-h-0 text-center font-bold">
           <p>Progressão</p>
-          <canvas id="progression"></canvas>
+          <div class="relative w-full flex-1 min-h-0">
+            <canvas id="progression"></canvas>
+          </div>
         </div>
       </section>
     </main>

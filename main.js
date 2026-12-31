@@ -78,6 +78,10 @@ function renderProgression(evt) {
         },
       ],
     },
+    options: {
+      responsive: true,
+      maintainAspectRatio: false,
+    },
   });
 
   progressionChartReference = new Chart(progressionChart, {
@@ -103,6 +107,7 @@ function renderProgression(evt) {
     },
     options: {
       responsive: true,
+      maintainAspectRatio: false,
       scales: {
         x: {
           stacked: true,
